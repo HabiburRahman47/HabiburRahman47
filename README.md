@@ -16,6 +16,7 @@ I enjoy solving technical problems, designing maintainable software, and continu
 ### Backend Development
 - Java
 - Spring Boot
+- FastAPI
 - Node.js
 - Express.js
 - RESTful API Design
